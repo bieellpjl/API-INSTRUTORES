@@ -1,0 +1,6 @@
+### Listar todos os usuarios do curso
+GET /cursos/:id/duracao-total
+
+
+
+
